@@ -756,10 +756,7 @@ mod arm64 {
       crate::headers::arm64::clear_last_name_node();
       RENDERING.with(|slot| slot.set(prev));
       if valid {
-         if ACTIVE_COUNT.load(Ordering::Relaxed) > 0 {
-            decorate(&raw mut out, id);
-         }
-         crate::double_click::wrap_row(&raw mut out, id);
+         decorate(&raw mut out, id);
       }
       out
    }

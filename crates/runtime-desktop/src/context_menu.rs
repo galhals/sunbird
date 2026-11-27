@@ -91,7 +91,8 @@ struct MenuSymbols {
    props_new:         PropsNewFn,
    with_id:           WithIdFn,
    with_icon:         WithIconFn,
-   /// Not located on arm64, where danger items keep the default color.
+   /// Optional danger color setter; `None` when not located, leaving danger
+   /// items with the default color.
    with_color:        Option<WithColorFn>,
    vec_push:          VecPushFn,
    /// `MenuItem::Separator`'s tag, `None` when arm64's push doesn't decode.
